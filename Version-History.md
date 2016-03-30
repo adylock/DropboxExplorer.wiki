@@ -1,9 +1,3 @@
-## Planned Future Features
-* Options to control whether to overwrite existing file or generate new name within Dropbox while in Save Dialog.
-* Convert back button into split button to jump back several levels in one action.
-* Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
-
-## Version History
 ### v1.2.0 (_pre-release_)
 * Ability to retrieve share URL in Open Dialog instead of downloading the actual file.
 * Create folder button in Save Dialog.
