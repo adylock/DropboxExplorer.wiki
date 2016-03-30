@@ -4,7 +4,7 @@
 * Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
 
 ## Version History
-### v1.2.0 (_pre-release_)
+### v1.2.0 (_In Development_)
 * Ability to retrieve share URL in Open Dialog instead of downloading the actual file.
 * Create folder button in Save Dialog.
 
