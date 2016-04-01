@@ -4,7 +4,7 @@
 * Expose more of the internal controls for use outside of the common dialogs.
 
 ## Version History
-### v1.2.0 (_In Development_)
+### v1.2.0 (1-April-2016)
 * Ability to retrieve share URL in Open Dialog instead of downloading the actual file.
 * Create folder button in Save Dialog.
 * New property allowing a choice of always overwriting, always generating a new unique name, or prompting for user confirmation if the file already exists in the File Save dialog.
