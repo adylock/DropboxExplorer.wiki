@@ -1,4 +1,5 @@
 ## Planned Future Features
+* Filter combo to limit file list to a specific file type
 * Convert back button into split button to jump back several levels in one action.
 * Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
 * Expose more of the internal controls for use outside of the common dialogs.
