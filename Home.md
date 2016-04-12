@@ -3,6 +3,7 @@
 * Convert back button into split button to jump back several levels in one action.
 * Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
 * Expose more of the internal controls for use outside of the common dialogs.
+* Create other controls such as folder tree or folder combo box.
 
 ## Version History
 ### v1.2.0 (1-April-2016)
