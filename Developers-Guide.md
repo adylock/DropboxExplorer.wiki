@@ -85,7 +85,7 @@ private void btnSaveDialogManualUpload_Click(object sender, EventArgs e)
             string mySelectedFile = dlg.SelectedFile;
  
             // The file can be uploaded using the UploadFileToCurrentFolder function
-            dlg.uploadFileToCurrentFolder(myLocalFilePath);
+            dlg.UploadFileToCurrentFolder(myLocalFilePath);
         }
     }
 }
