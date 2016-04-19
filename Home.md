@@ -1,11 +1,14 @@
 ## Planned Future Features
-* Filter combo box for limiting file list to a specific file type
-* Convert back button into split button to jump back several levels in one action.
 * Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
 * Expose more of the internal controls for use outside of the common dialogs.
 * Create other controls such as folder tree or folder combo box.
 
 ## Version History
+### v1.3.0 (Not yet published to NuGet)
+* Filter combo box for limiting file list to a specific file type.
+* Convert back button into split button to jump back several levels in one action.
+* Fixed bug with file name when uploading a file.
+
 ### v1.2.0 (1-April-2016)
 * Ability to retrieve share URL in Open Dialog instead of downloading the actual file.
 * Create folder button in Save Dialog.
