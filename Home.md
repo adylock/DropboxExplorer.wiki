@@ -6,7 +6,7 @@
 ## Version History
 ### v1.3.0 (Not yet published to NuGet)
 * Filter combo box for limiting file list to a specific file type.
-* Convert back button into split button to jump back several levels in one action.
+* Back button is now a split button to jump back several levels in one action.
 * Fixed bug with file name when uploading a file.
 
 ### v1.2.0 (1-April-2016)
