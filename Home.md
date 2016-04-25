@@ -1,5 +1,5 @@
 ## Planned Future Features
-* File transfer progress
+* File transfer progress.
 * Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
 * Expose more of the internal controls for use outside of the common dialogs.
 * Create other controls such as folder tree or folder combo box.
