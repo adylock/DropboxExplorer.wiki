@@ -1,10 +1,11 @@
 ## Planned Future Features
+* File transfer progress
 * Convert crumb bar buttons into split buttons to jump directly to siblings of ancestors.
 * Expose more of the internal controls for use outside of the common dialogs.
 * Create other controls such as folder tree or folder combo box.
 
 ## Version History
-### v1.3.0 (Not yet published to NuGet)
+### v1.3.0 (25-April-2016)
 * Filter combo box for limiting file list to a specific file type.
 * Back button is now a split button to jump back several levels in one action.
 * Fixed bug with file name when uploading a file.
