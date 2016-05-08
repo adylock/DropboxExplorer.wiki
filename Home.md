@@ -1,11 +1,11 @@
 ## Planned Future Features
-* File transfer progress.
 * Expose more of the internal controls for use outside of the common dialogs.
 * Create other controls such as folder tree or folder combo box.
 
 ## Version History
 ### v1.4.0 (Not yet published to NuGet)
 * Search box to scan current and child folders.
+* File transfer progress.
 
 ### v1.3.0 (25-April-2016)
 * Filter combo box for limiting file list to a specific file type.
