@@ -23,7 +23,7 @@
 * Asynchronous issues with repeat clicks on toolbar buttons. 
 * Windows scaling layout issues for high DPI screens. 
 * High quality hand cursor from operating system instead of the .NET version. 
-* The main FileBrowser control has been made public and can therefore be used directly in your own UI. Future release will enhance the features available on this control.
+* The main FileBrowser control has been made public and can therefore be used directly in your own UI.
 
 ### v1.1.0 (21-Mar-2016)
 * First stable version
