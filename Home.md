@@ -1,11 +1,14 @@
 ## Planned Future Features
+* Optional ability to remember credentials.
 * Expose more of the internal controls for use outside of the common dialogs.
 * Create other controls such as folder tree or folder combo box.
 
 ## Version History
 ### v1.4.0 (Not yet published to NuGet)
-* Search box to scan current and child folders.
-* File transfer progress.
+* Search box to scan current and child folders. Additional Path column in detail view. 
+* File transfer progress with estimated time remaining.
+* Improved behavior when cancelling a file transfer.
+* Performance improvement for filter matching.
 
 ### v1.3.0 (25-April-2016)
 * Filter combo box for limiting file list to a specific file type.
