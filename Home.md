@@ -9,6 +9,7 @@
 * File transfer progress with estimated time remaining.
 * Improved behavior when cancelling a file transfer.
 * Performance improvement for filter matching.
+* Dropbox account details on toolbar.
 
 ### v1.3.0 (25-April-2016)
 * Filter combo box for limiting file list to a specific file type.
