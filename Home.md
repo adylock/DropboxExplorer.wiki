@@ -4,7 +4,7 @@
 * Create other controls such as folder tree or folder combo box.
 
 ## Version History
-### v1.4.0 (Not yet published to NuGet)
+### v1.4.0 (7-June-2016)
 * Search box to scan current and child folders. Additional Path column in detail view. 
 * File transfer progress with estimated time remaining.
 * Improved behavior when cancelling a file transfer.
