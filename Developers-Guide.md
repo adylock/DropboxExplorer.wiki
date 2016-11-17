@@ -23,70 +23,58 @@ Copy one of the following pieces of code into an event handler to show either th
 
 **Open Dialog – Automatic Download**
 ```
-private void btnOpenDialogAutoDownload_Click(object sender, EventArgs e)
+using (var dlg = new DropboxExplorer.OpenDropboxDialog())
 {
-    using (var dlg = new DropboxExplorer.OpenDropboxDialog())
+    // If the DownloadFolder property is configured, 
+    // the file will be automatically downloaded to this location
+    dlg.DownloadFolder = myDownloadFolder;
+    if (dlg.ShowDialog(this) == DialogResult.OK)
     {
-        // If the DownloadFolder property is configured, 
-        // the file will be automatically downloaded to this location
-        dlg.DownloadFolder = myDownloadFolder;
-        if (dlg.ShowDialog(this) == DialogResult.OK)
-        {
-            MessageBox.Show(this, "File downloaded");
-        }
+        MessageBox.Show(this, "File downloaded");
     }
 }
 ```
 
 **Open Dialog – Manual Download**
 ```
-private void btnOpenDialogManualDownload_Click(object sender, EventArgs e)
+using (var dlg = new DropboxExplorer.OpenDropboxDialog())
 {
-    using (var dlg = new DropboxExplorer.OpenDropboxDialog())
+    if (dlg.ShowDialog(this) == DialogResult.OK)
     {
-        if (dlg.ShowDialog(this) == DialogResult.OK)
-        {
-            // The selected file path can be interrogated via the SelectedFile property
-            string mySelectedFile = dlg.SelectedFile;
- 
-            // The file can be downloaded using the DownloadSelectedFile function
-            dlg.DownloadSelectedFile(myLocalFilePath);
-        }
+        // The selected file path can be interrogated via the SelectedFile property
+        string mySelectedFile = dlg.SelectedFile;
+
+        // The file can be downloaded using the DownloadSelectedFile function
+        dlg.DownloadSelectedFile(myLocalFilePath);
     }
 }
 ```
 
 **Save Dialog – Automatic Upload**
 ```
-private void btnSaveDialogAutoUpload_Click(object sender, EventArgs e)
+using (var dlg = new DropboxExplorer.SaveDropboxDialog())
 {
-    using (var dlg = new DropboxExplorer.SaveDropboxDialog())
+    // Set the UploadFile property to automatically upload
+    // the file to the user specified destination
+    dlg.UploadFile = myFileToUpload;
+    if (dlg.ShowDialog(this) == DialogResult.OK)
     {
-        // Set the UploadFile property to automatically upload
-        // the file to the user specified destination
-        dlg.UploadFile = myFileToUpload;
-        if (dlg.ShowDialog(this) == DialogResult.OK)
-        {
-            MessageBox.Show(this, "File uploaded");
-        }
+        MessageBox.Show(this, "File uploaded");
     }
 }
 ```
 
 **Save Dialog – Manual Upload**
 ```
-private void btnSaveDialogManualUpload_Click(object sender, EventArgs e)
+using (var dlg = new DropboxExplorer.SaveDropboxDialog())
 {
-    using (var dlg = new DropboxExplorer.SaveDropboxDialog())
+    if (dlg.ShowDialog(this) == DialogResult.OK)
     {
-        if (dlg.ShowDialog(this) == DialogResult.OK)
-        {
-            // The destination file path can be interrogated via the SelectedFile property
-            string mySelectedFile = dlg.SelectedFile;
- 
-            // The file can be uploaded using the UploadFileToCurrentFolder function
-            dlg.UploadFileToCurrentFolder(myLocalFilePath);
-        }
+        // The destination file path can be interrogated via the SelectedFile property
+        string mySelectedFile = dlg.SelectedFile;
+
+        // The file can be uploaded using the UploadFileToCurrentFolder function
+        dlg.UploadFileToCurrentFolder(myLocalFilePath);
     }
 }
 ```
