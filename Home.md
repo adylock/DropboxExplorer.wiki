@@ -4,6 +4,9 @@
 * Create other controls such as folder tree or folder combo box.
 
 ## Version History
+### v1.5.0 (25-October-2016)
+* Upgraded to Dropbox API v3.6.
+
 ### v1.4.0 (7-June-2016)
 * Search box to scan current and child folders. Additional Path column in detail view. 
 * File transfer progress with estimated time remaining.
